@@ -1,0 +1,40 @@
+{
+  "scope": "macOS staging rehearsal, not a Linux release archive",
+  "stage": "/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game",
+  "checks": [
+    {
+      "target": [
+        "Game"
+      ],
+      "passed": true,
+      "output": "\u2139 [279/281] Replayed Game\ninfo: Game.lean:34:0: i18n: file created at /Users/iib/Projects/lean4quantum-game/game/.i18n/en/Game.pot\nAll targets up-to-date (281 jobs).\ninfo: GameServer: remote URL changed\n  old: git@github.com:hhu-adam/GameServer.git\n  new: https://github.com/hhu-adam/GameServer.git\ninfo: importGraph: remote URL changed\n  old: git@github.com:leanprover-community/import-graph\n  new: https://github.com/leanprover-community/import-graph\nwarning: importGraph: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/importGraph\ninfo: i18n: remote URL changed\n  old: git@github.com:hhu-adam/lean-i18n\n  new: https://github.com/hhu-adam/lean-i18n\nwarning: i18n: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/i18n\ninfo: batteries: remote URL changed\n  old: git@github.com:leanprover-community/batteries\n  new: https://github.com/leanprover-community/batteries\nwarning: batteries: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/batteries\ninfo: Cli: remote URL changed\n  old: git@github.com:leanprover/lean4-cli\n  new: https://github.com/leanprover/lean4-cli\nwarning: Cli: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/Cli\n"
+    },
+    {
+      "target": [
+        "GameServer"
+      ],
+      "passed": true,
+      "output": "All targets up-to-date (71 jobs).\ninfo: GameServer: remote URL changed\n  old: git@github.com:hhu-adam/GameServer.git\n  new: https://github.com/hhu-adam/GameServer.git\ninfo: importGraph: remote URL changed\n  old: git@github.com:leanprover-community/import-graph\n  new: https://github.com/leanprover-community/import-graph\nwarning: importGraph: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/importGraph\ninfo: i18n: remote URL changed\n  old: git@github.com:hhu-adam/lean-i18n\n  new: https://github.com/hhu-adam/lean-i18n\nwarning: i18n: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/i18n\ninfo: batteries: remote URL changed\n  old: git@github.com:leanprover-community/batteries\n  new: https://github.com/leanprover-community/batteries\nwarning: batteries: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/batteries\ninfo: Cli: remote URL changed\n  old: git@github.com:leanprover/lean4-cli\n  new: https://github.com/leanprover/lean4-cli\nwarning: Cli: repository has local changes:\n  /private/var/folders/0b/vg3wmjzd6sz4lwctnszhvzmc0000gn/T/quantum-packaging-rehearsal-7ng5duz4/game/.lake/packages/Cli\n"
+    }
+  ],
+  "git_metadata_excluded": false,
+  "editor_indices_empty": true,
+  "known_batteries_docs_symlink_excluded": true,
+  "original_without_dependency_git_checks": [
+    {
+      "target": [
+        "Game"
+      ],
+      "passed": false,
+      "output": "info: GameServer: materializing new dependency\ninfo: GameServer: fetching revision '5a20d428de380aa233285ef465df3b37d909fd05' from https://github.com/hhu-adam/GameServer.git\ninfo: stderr:\nssh: Could not resolve hostname github.com: -65563\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\nerror: GameServer: failed to fetch the package revision\n  5a20d428de380aa233285ef465df3b37d909fd05\nfrom the Git repository at\n  https://github.com/hhu-adam/GameServer.git\n"
+    },
+    {
+      "target": [
+        "GameServer"
+      ],
+      "passed": false,
+      "output": "info: GameServer: remote URL changed\n  old: git@github.com:hhu-adam/GameServer.git\n  new: https://github.com/hhu-adam/GameServer.git\ninfo: GameServer: fetching revision '5a20d428de380aa233285ef465df3b37d909fd05' from https://github.com/hhu-adam/GameServer.git\ninfo: stderr:\nssh: Could not resolve hostname github.com: -65563\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\nerror: GameServer: failed to fetch the package revision\n  5a20d428de380aa233285ef465df3b37d909fd05\nfrom the Git repository at\n  https://github.com/hhu-adam/GameServer.git\n"
+    }
+  ],
+  "dependency_git_policy": "Only pinned detached HEAD, generated public remote configuration, index, shallow boundary and object data; no project Git, hooks, logs or credentials."
+}

@@ -1,0 +1,24 @@
+name = "Game"
+defaultTargets = ["Game"]
+moreLeanArgs = ["-Dtrace.debug=false"]
+
+[leanOptions]
+linter.all = false
+pp.showLetValues = true
+tactic.hygienic = false
+maxHeartbeats = 8000000
+maxRecDepth = 4000
+
+[moreServerOptions]
+trace.debug = true
+
+[[require]]
+name = "GameServer"
+scope = "hhu-adam"
+git = "https://github.com/hhu-adam/GameServer.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Game"
+srcDir = "game"
+needs = ["@GameServer/GameServer"]

@@ -1,0 +1,17 @@
+image:
+  file: .docker/gitpod/Dockerfile
+
+vscode:
+  extensions:
+    - leanprover.lean4
+
+tasks:
+  - init: |
+      bash .devcontainer/setup.sh
+    command: make serve
+
+ports:
+  - port: 3000
+    onOpen: open-preview
+  - port: 8000
+    onOpen: ignore

@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-13",
+  "scope": "Lean sources only; strings preserved, nested comments handled",
+  "note": "Release Python scripts change functionality and are covered by tests, not a comment-only claim.",
+  "files": {
+    "game/lakefile.lean": {
+      "before_sha256": "b0ccc42e2acb307a725b30173a96f09a31988a864f05be110a9787f40eaba899",
+      "after_sha256": "c8a75d072ab7f74fd37ae0ffb09511fd6fde8d33b18b552e6b447a3b1af11a05",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game.lean": {
+      "before_sha256": "05b2c532e7f9bd14a9bcf1ed6485db38e16c29c172ae7d33035cbd13e645d80e",
+      "after_sha256": "05b2c532e7f9bd14a9bcf1ed6485db38e16c29c172ae7d33035cbd13e645d80e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Doc/Definitions.lean": {
+      "before_sha256": "9c45a23ac1ab3b00c958f6638c67b02c92bd79af975dd37dec28f53a0af41980",
+      "after_sha256": "4c678d8ac0b9c5cbdca47724a9474d1548c69a21bbefe703ef03bf5c83068c7e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Doc/Tactics.lean": {
+      "before_sha256": "9f455a585676e304233900b75cb7355633735c18e4437176e86afb4304fb0c34",
+      "after_sha256": "9f455a585676e304233900b75cb7355633735c18e4437176e86afb4304fb0c34",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Doc/Theorems.lean": {
+      "before_sha256": "73c96017032b9cfdaa656c1db465c627eca8d0ac589172ee812b0d371c4131a8",
+      "after_sha256": "48d25e10f863ed9f8e0d5229d292d29b2b6c55eacef78066df9eff47318e91f4",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L01_ExplicitISq.lean": {
+      "before_sha256": "6bc137170a9a3229bd423caefe6e4b2e3cc6d1e7798b7424044075a855ed658a",
+      "after_sha256": "6bc137170a9a3229bd423caefe6e4b2e3cc6d1e7798b7424044075a855ed658a",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L02_ISquared.lean": {
+      "before_sha256": "103a37dd240e33465325f0396a7b9a4a60967a8cd0a222713f400f805ef0a642",
+      "after_sha256": "103a37dd240e33465325f0396a7b9a4a60967a8cd0a222713f400f805ef0a642",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L03_NormSqI.lean": {
+      "before_sha256": "bd30ec3ef1d275ac25f7e129c6e9dd4b4d173c5651f2a5f7987775c382b068db",
+      "after_sha256": "bd30ec3ef1d275ac25f7e129c6e9dd4b4d173c5651f2a5f7987775c382b068db",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L04_INeOne.lean": {
+      "before_sha256": "bdfd63db507e75081cec3b9742fe3e233e5607fad1b1b2f2db37093ab9542bc9",
+      "after_sha256": "bdfd63db507e75081cec3b9742fe3e233e5607fad1b1b2f2db37093ab9542bc9",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L05_Phases.lean": {
+      "before_sha256": "37777c7c20749c3440f5275f511b0510d0626fb6cfb43f45986c7b313a164659",
+      "after_sha256": "37777c7c20749c3440f5275f511b0510d0626fb6cfb43f45986c7b313a164659",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L06_ConjConj.lean": {
+      "before_sha256": "a246c5c890a61169cf67b0ea3816c127da379530ddfaa73ef5fccd789e50cef3",
+      "after_sha256": "a246c5c890a61169cf67b0ea3816c127da379530ddfaa73ef5fccd789e50cef3",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L07_NormSqNeg.lean": {
+      "before_sha256": "dc5afaf98aecfe76f9052f0742ec341b5710ef79ebf35dd36b869b44a5c7fa36",
+      "after_sha256": "dc5afaf98aecfe76f9052f0742ec341b5710ef79ebf35dd36b869b44a5c7fa36",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L08_NormSqConj.lean": {
+      "before_sha256": "526077b5cbd7f6ea35c8af97d8723ad310937a88cd4b4c91320227aa53bf0884",
+      "after_sha256": "526077b5cbd7f6ea35c8af97d8723ad310937a88cd4b4c91320227aa53bf0884",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L09_MulConj.lean": {
+      "before_sha256": "9bdce6047a421a295d27c9b974c4af19639959460f3a14942d524ef7dea8690b",
+      "after_sha256": "9bdce6047a421a295d27c9b974c4af19639959460f3a14942d524ef7dea8690b",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes/L10_NormSqMul.lean": {
+      "before_sha256": "660e185e10dfd83c60167a5f6e051c73c4018f578db06f22f17f30203827e92f",
+      "after_sha256": "660e185e10dfd83c60167a5f6e051c73c4018f578db06f22f17f30203827e92f",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Amplitudes.lean": {
+      "before_sha256": "127202199ba6f7faef334692820c15a9fb09035d3cb6dfd63c8bcf08291dcc81",
+      "after_sha256": "127202199ba6f7faef334692820c15a9fb09035d3cb6dfd63c8bcf08291dcc81",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L01_ZStrategy.lean": {
+      "before_sha256": "5a5d93bdc03e8014d5b5bf6a538b2339f8e21890a5d505232b18dbd5eb9b33cd",
+      "after_sha256": "5a5d93bdc03e8014d5b5bf6a538b2339f8e21890a5d505232b18dbd5eb9b33cd",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L02_Tilted.lean": {
+      "before_sha256": "6920470caae7ae7eb99107f2fa6a977122cf03f882db3c753afd35c6510ce46f",
+      "after_sha256": "6920470caae7ae7eb99107f2fa6a977122cf03f882db3c753afd35c6510ce46f",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L03_SqNonneg.lean": {
+      "before_sha256": "0f2735a873fe0e79972e9c07e181203cf7568e2c772a423d55ad204f9ba93d36",
+      "after_sha256": "0f2735a873fe0e79972e9c07e181203cf7568e2c772a423d55ad204f9ba93d36",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L04_Helstrom.lean": {
+      "before_sha256": "f609f056013740d937d1f34fa1dddd8bd7f45d54dd838276a88d00fb439f3123",
+      "after_sha256": "f609f056013740d937d1f34fa1dddd8bd7f45d54dd838276a88d00fb439f3123",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L05_NoCloning.lean": {
+      "before_sha256": "aaada11cd0beecbadb7996b38083fccc15b5ff34713f239e0c78133205794db7",
+      "after_sha256": "aaada11cd0beecbadb7996b38083fccc15b5ff34713f239e0c78133205794db7",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L06_NoCloningRay.lean": {
+      "before_sha256": "46593dfb118d4ad8f897d5ea82379df9343512e16d9a69c727e4a24f0c9332a9",
+      "after_sha256": "46593dfb118d4ad8f897d5ea82379df9343512e16d9a69c727e4a24f0c9332a9",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L07_NoEve.lean": {
+      "before_sha256": "71966f3f6bbcfe928710f08abea3678fc5c3aea4d5ac6af86989dddbb3422efd",
+      "after_sha256": "71966f3f6bbcfe928710f08abea3678fc5c3aea4d5ac6af86989dddbb3422efd",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L08_EveWrongBasis.lean": {
+      "before_sha256": "63d5fd170ab446d296ddaa914ee8afda125cac42854355e5866b86d00a55b82a",
+      "after_sha256": "63d5fd170ab446d296ddaa914ee8afda125cac42854355e5866b86d00a55b82a",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L09_TwentyFive.lean": {
+      "before_sha256": "44273d1a3a0317ab6a00ce1a2080adca613bb0569470431a2c567c490fdb38a9",
+      "after_sha256": "44273d1a3a0317ab6a00ce1a2080adca613bb0569470431a2c567c490fdb38a9",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L10_AnyMix.lean": {
+      "before_sha256": "e56769d4ffe19ca5d6f8460d09bbf110ec849c111fcab835ad70ca132783dcee",
+      "after_sha256": "e56769d4ffe19ca5d6f8460d09bbf110ec849c111fcab835ad70ca132783dcee",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84/L11_CatchingEve.lean": {
+      "before_sha256": "396764105b4be7047cd1b9693985a676f09aa09166e2804224cfda651e96d129",
+      "after_sha256": "396764105b4be7047cd1b9693985a676f09aa09166e2804224cfda651e96d129",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/BB84.lean": {
+      "before_sha256": "11f522a2646911ed80f08f7bd5700973b855e801e858687edf2b3e45188f8114",
+      "after_sha256": "11f522a2646911ed80f08f7bd5700973b855e801e858687edf2b3e45188f8114",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L01_BasisPair.lean": {
+      "before_sha256": "dd5c0c7de0b3e4b5b259c65e242c536d2b3ee547acbea17b6e0865e9267f4cde",
+      "after_sha256": "dd5c0c7de0b3e4b5b259c65e242c536d2b3ee547acbea17b6e0865e9267f4cde",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L02_Bell.lean": {
+      "before_sha256": "cfd6c0c4eb48c98cb17e2d0d1385e6a4ccb20a938acff853b3222d3c80d84b6e",
+      "after_sha256": "cfd6c0c4eb48c98cb17e2d0d1385e6a4ccb20a938acff853b3222d3c80d84b6e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L03_Correlations.lean": {
+      "before_sha256": "93bb0c86f2ab4ac55bb110e0d3999681363846e825bec2d62c923b4062d0183e",
+      "after_sha256": "93bb0c86f2ab4ac55bb110e0d3999681363846e825bec2d62c923b4062d0183e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L04_Entangled.lean": {
+      "before_sha256": "1730fecff4f23e01908226af989b5ca713548450126b5d74f83aa48269eb313c",
+      "after_sha256": "1730fecff4f23e01908226af989b5ca713548450126b5d74f83aa48269eb313c",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L05_AliceFlip.lean": {
+      "before_sha256": "2d200a3570fcb9a8d511cf26c294223cdef42398eb0fd66f75fd1e6b438fa791",
+      "after_sha256": "2d200a3570fcb9a8d511cf26c294223cdef42398eb0fd66f75fd1e6b438fa791",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L06_AlicePhase.lean": {
+      "before_sha256": "4960fc96d1f48a29bfdf7c24e06a82671795d935c7a3be6d69b6ce9bc4ff1566",
+      "after_sha256": "4960fc96d1f48a29bfdf7c24e06a82671795d935c7a3be6d69b6ce9bc4ff1566",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L07_Decode.lean": {
+      "before_sha256": "e2c6dce6e9f536af417d17e486ecd9dc9de4132ba8ae8d811b8ebddd404ab1b8",
+      "after_sha256": "e2c6dce6e9f536af417d17e486ecd9dc9de4132ba8ae8d811b8ebddd404ab1b8",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement/L08_DenseCoding.lean": {
+      "before_sha256": "37838e7d0ee7e6d14fa628ded075ca34c62b23303f868ed871201f2eeff359e2",
+      "after_sha256": "37838e7d0ee7e6d14fa628ded075ca34c62b23303f868ed871201f2eeff359e2",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Entanglement.lean": {
+      "before_sha256": "e650db1a0294205095a100e4d3593a65201c4672c2264680fd7ef1c76e074751",
+      "after_sha256": "e650db1a0294205095a100e4d3593a65201c4672c2264680fd7ef1c76e074751",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L01_MziEq.lean": {
+      "before_sha256": "0c41856c25cb0a1f2493cdc68c44636d382481e480098155a7e26a84e18c9f37",
+      "after_sha256": "0c41856c25cb0a1f2493cdc68c44636d382481e480098155a7e26a84e18c9f37",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L02_DarkPort.lean": {
+      "before_sha256": "05ddf6177e22e3db00a8c85ee624b159aab4072b9789c26bb50e9b1d61bcaf6a",
+      "after_sha256": "05ddf6177e22e3db00a8c85ee624b159aab4072b9789c26bb50e9b1d61bcaf6a",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L03_PathsCancel.lean": {
+      "before_sha256": "a2fd3f27cdcab44bd40e7ef807a161100df7702ca8bc70cbcae2c2de45eb42ff",
+      "after_sha256": "a2fd3f27cdcab44bd40e7ef807a161100df7702ca8bc70cbcae2c2de45eb42ff",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L04_OnePath.lean": {
+      "before_sha256": "a0d5ac639abaf006b7e172a1895d5147090d4d476a7bd313bcc137a95a5c05a0",
+      "after_sha256": "a0d5ac639abaf006b7e172a1895d5147090d4d476a7bd313bcc137a95a5c05a0",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L05_TwoQubits.lean": {
+      "before_sha256": "9d52d222ee4796bd03a957e58272f4625701da79f0b8ec03e295b089620703fa",
+      "after_sha256": "9d52d222ee4796bd03a957e58272f4625701da79f0b8ec03e295b089620703fa",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L06_Record.lean": {
+      "before_sha256": "388c52b3a1c28e51a14cff170d002a209e8de8719c23658c45b75a69cabe4f00",
+      "after_sha256": "388c52b3a1c28e51a14cff170d002a209e8de8719c23658c45b75a69cabe4f00",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L07_FiftyFifty.lean": {
+      "before_sha256": "de35c101065897e0b6dbbb797f8114e2aad3b69fd067685afda339a68fda0a81",
+      "after_sha256": "de35c101065897e0b6dbbb797f8114e2aad3b69fd067685afda339a68fda0a81",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L08_Entangled.lean": {
+      "before_sha256": "dcddfa6a52509fb43f009df11fac2abde0ea029dd643657b115eefb056bf77d4",
+      "after_sha256": "dcddfa6a52509fb43f009df11fac2abde0ea029dd643657b115eefb056bf77d4",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L09_TensorDetZero.lean": {
+      "before_sha256": "1fcfb50143e4f43e6ede42fd5c926311088b0be85858c58aeb5ec36468afc7a3",
+      "after_sha256": "1fcfb50143e4f43e6ede42fd5c926311088b0be85858c58aeb5ec36468afc7a3",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L10_NotProduct.lean": {
+      "before_sha256": "10ef7b7e57f602199d64def876e40826d39acf4cec4db9bd732d464024ef3719",
+      "after_sha256": "10ef7b7e57f602199d64def876e40826d39acf4cec4db9bd732d464024ef3719",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L11_OceanX.lean": {
+      "before_sha256": "447f97b5a0b8eb54f02f98abcd0f409ec471edb87122f9a5205e5ffbc5597e01",
+      "after_sha256": "447f97b5a0b8eb54f02f98abcd0f409ec471edb87122f9a5205e5ffbc5597e01",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L12_OceanZ.lean": {
+      "before_sha256": "8c2d08466e78e449976062d00794f1677daffa8bd089d65e5818f98b28349017",
+      "after_sha256": "8c2d08466e78e449976062d00794f1677daffa8bd089d65e5818f98b28349017",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L13_OceanBoth.lean": {
+      "before_sha256": "6fe816f0a848b27df795fd5c5446a7f0093952c7b9a738189b96a84b51a17767",
+      "after_sha256": "6fe816f0a848b27df795fd5c5446a7f0093952c7b9a738189b96a84b51a17767",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L14_SloppyExtremes.lean": {
+      "before_sha256": "26582f838a7b16e3abc6b32261b63fbe7a460b22924f77ab83cefec16dfd88c6",
+      "after_sha256": "26582f838a7b16e3abc6b32261b63fbe7a460b22924f77ab83cefec16dfd88c6",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L15_SloppyRecord.lean": {
+      "before_sha256": "f2e38d20de3d264414f059b4f562ab8821694b4a391793d51fc6ad30872f90ac",
+      "after_sha256": "f2e38d20de3d264414f059b4f562ab8821694b4a391793d51fc6ad30872f90ac",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer/L16_Visibility.lean": {
+      "before_sha256": "e074c2da1a8b1a678bd5735f8d18cee797beea92b1de109271e0da3fea49eca2",
+      "after_sha256": "e074c2da1a8b1a678bd5735f8d18cee797beea92b1de109271e0da3fea49eca2",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Interferometer.lean": {
+      "before_sha256": "575d5a7847f18905a4035a9ef6d8b41c07d89a9b0fffb4453ae26fa0c3893142",
+      "after_sha256": "575d5a7847f18905a4035a9ef6d8b41c07d89a9b0fffb4453ae26fa0c3893142",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L01_Bracket.lean": {
+      "before_sha256": "1a3159766704ee0e0a362f3c252d1b6396f2baff594f5b142fa4de633df84633",
+      "after_sha256": "1a3159766704ee0e0a362f3c252d1b6396f2baff594f5b142fa4de633df84633",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L02_WhyConj.lean": {
+      "before_sha256": "75de6b032fa5faa1e7bb34457af0df3bb76f257d3b814bb513f9788eb618e09a",
+      "after_sha256": "75de6b032fa5faa1e7bb34457af0df3bb76f257d3b814bb513f9788eb618e09a",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L03_Orthogonal.lean": {
+      "before_sha256": "63ff72eefaf45ef964408abe64faf8f96ce618881ab52268af4a0567e9ae06d6",
+      "after_sha256": "63ff72eefaf45ef964408abe64faf8f96ce618881ab52268af4a0567e9ae06d6",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L04_SwapExample.lean": {
+      "before_sha256": "c92f8eef5d87e17a79ce37ca9b0435e07fb1be794c7aed4f5a0a437667ac2005",
+      "after_sha256": "c92f8eef5d87e17a79ce37ca9b0435e07fb1be794c7aed4f5a0a437667ac2005",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L05_BracketSwap.lean": {
+      "before_sha256": "295989bdf70959fc244ff36be9f89f9a78bd75b59666431d2823a6c0bbb63392",
+      "after_sha256": "295989bdf70959fc244ff36be9f89f9a78bd75b59666431d2823a6c0bbb63392",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L06_BornSymm.lean": {
+      "before_sha256": "b0bde84ae2838901e2dfe25f03101cb5286d54ee5004d3949f66da18ed266f18",
+      "after_sha256": "b0bde84ae2838901e2dfe25f03101cb5286d54ee5004d3949f66da18ed266f18",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L07_ProbSymm.lean": {
+      "before_sha256": "7f0e92a18f00d407c2860162eecad8242e3819b248c9f702feab3daef50b9fd0",
+      "after_sha256": "7f0e92a18f00d407c2860162eecad8242e3819b248c9f702feab3daef50b9fd0",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L08_TotalProbability.lean": {
+      "before_sha256": "94189bbbd02eb64a19d1267837d1aad5b61d58d61219dced4b774e98f609592b",
+      "after_sha256": "94189bbbd02eb64a19d1267837d1aad5b61d58d61219dced4b774e98f609592b",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L09_BasisCertainty.lean": {
+      "before_sha256": "dcd4d5e3d667c9d15c8261b089d5e3d7c30155dfc70ab9714810d1463cec06bc",
+      "after_sha256": "dcd4d5e3d667c9d15c8261b089d5e3d7c30155dfc70ab9714810d1463cec06bc",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L10_Unbiased.lean": {
+      "before_sha256": "601f9800d19c84bf50e08a136cab55f0c2b0b9ea788f867b7bc39c586afd579a",
+      "after_sha256": "601f9800d19c84bf50e08a136cab55f0c2b0b9ea788f867b7bc39c586afd579a",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L11_ReverseUnbiased.lean": {
+      "before_sha256": "6f81110932c9b295c25dcd9b3b2de884becd1c606a20b5a67273bce8d7111b86",
+      "after_sha256": "6f81110932c9b295c25dcd9b3b2de884becd1c606a20b5a67273bce8d7111b86",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L12_Collapse.lean": {
+      "before_sha256": "971065929d1c1820481ba66706af35c951d838cc4bcfefc96519aa137dd5cf3e",
+      "after_sha256": "971065929d1c1820481ba66706af35c951d838cc4bcfefc96519aa137dd5cf3e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement/L13_InfoDestroyed.lean": {
+      "before_sha256": "d0894b588ca9c2440038aeaeb01fa333e0816e638511361eb4f2a742ac166ce4",
+      "after_sha256": "d0894b588ca9c2440038aeaeb01fa333e0816e638511361eb4f2a742ac166ce4",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Measurement.lean": {
+      "before_sha256": "b149062b255cdb47c0056a77742e5bdf637f39e092158906b000cfc090c7179a",
+      "after_sha256": "b149062b255cdb47c0056a77742e5bdf637f39e092158906b000cfc090c7179a",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L01_HKet0.lean": {
+      "before_sha256": "25371d738fad04359c41f892d4b39411536153ec39869231438845d564b04434",
+      "after_sha256": "25371d738fad04359c41f892d4b39411536153ec39869231438845d564b04434",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L02_HKet1.lean": {
+      "before_sha256": "7681352c331af90167cf00c0f07db1e115a1a51e4f87fda9390eb46f9e2a3160",
+      "after_sha256": "7681352c331af90167cf00c0f07db1e115a1a51e4f87fda9390eb46f9e2a3160",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L03_FiftyFifty.lean": {
+      "before_sha256": "6a9c100e712eb45e9e8e9e7b2c615548c39765215407a540c47817006b3ec352",
+      "after_sha256": "6a9c100e712eb45e9e8e9e7b2c615548c39765215407a540c47817006b3ec352",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L04_PlusNeKet0.lean": {
+      "before_sha256": "b9b3aafb24df688260d0cb4acf832b460a7d33ef235f93e52922964969b662bd",
+      "after_sha256": "b9b3aafb24df688260d0cb4acf832b460a7d33ef235f93e52922964969b662bd",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L05_Interference.lean": {
+      "before_sha256": "da0ae23943fb29563a68dbb7002f916ad36ac93d232217575f340e59ca91116c",
+      "after_sha256": "da0ae23943fb29563a68dbb7002f916ad36ac93d232217575f340e59ca91116c",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L06_Ket0InX.lean": {
+      "before_sha256": "a1ee4a150e5b7b3699f16a7d63809ab72abf29756dc5addf7d83f7c194d1e4fa",
+      "after_sha256": "a1ee4a150e5b7b3699f16a7d63809ab72abf29756dc5addf7d83f7c194d1e4fa",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L07_Exact.lean": {
+      "before_sha256": "5d3f9ee850b39ee0201206e87b1ac5e854e99dc9acadb3c48165772dc8745d46",
+      "after_sha256": "5d3f9ee850b39ee0201206e87b1ac5e854e99dc9acadb3c48165772dc8745d46",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L08_HiddenCoin.lean": {
+      "before_sha256": "cd255641f36d3af92b8ff9c8b1a43af0768a04ca1972d15d84dfe189fa78f883",
+      "after_sha256": "cd255641f36d3af92b8ff9c8b1a43af0768a04ca1972d15d84dfe189fa78f883",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L09_NotACoin.lean": {
+      "before_sha256": "bdacaf666970be77a87a3cb665bc2aa94d23f3372c18efeb5c5e7b5aebc6759b",
+      "after_sha256": "bdacaf666970be77a87a3cb665bc2aa94d23f3372c18efeb5c5e7b5aebc6759b",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L10_XEigen.lean": {
+      "before_sha256": "a662aca52466a8fa07b30149b92fcb8acd837ba86987fc42ed9c568768031338",
+      "after_sha256": "a662aca52466a8fa07b30149b92fcb8acd837ba86987fc42ed9c568768031338",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L11_XEigenBalanced.lean": {
+      "before_sha256": "25cf090f1195d5808f888bb9556e941fdfd6a193d9a58e8052c1f15fe84ae443",
+      "after_sha256": "25cf090f1195d5808f888bb9556e941fdfd6a193d9a58e8052c1f15fe84ae443",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L12_RelativePhase.lean": {
+      "before_sha256": "4d478e3756cbc8168efcd1e18aea380955496b44cdc22ca2bcd6041b558b02a9",
+      "after_sha256": "4d478e3756cbc8168efcd1e18aea380955496b44cdc22ca2bcd6041b558b02a9",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L13_ZPlus.lean": {
+      "before_sha256": "4886793fe47bb852363814c185b1be3c499ca49df4846b3b408da9d3b0e06e5b",
+      "after_sha256": "4886793fe47bb852363814c185b1be3c499ca49df4846b3b408da9d3b0e06e5b",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L14_ZInvisible.lean": {
+      "before_sha256": "8535e118b9fd76b2d881c6f8a172fb9790dc601fafc780cb55dee6c32f6c378e",
+      "after_sha256": "8535e118b9fd76b2d881c6f8a172fb9790dc601fafc780cb55dee6c32f6c378e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L15_GlobalPhase.lean": {
+      "before_sha256": "75cef4c98cb0de4ec30dc365a20ade6c144bf2d79dc9b181562a3fea92dafcad",
+      "after_sha256": "75cef4c98cb0de4ec30dc365a20ade6c144bf2d79dc9b181562a3fea92dafcad",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition/L16_HH.lean": {
+      "before_sha256": "557a68e35e98191b8fd03c4a39a9891beb4adb438d3122f7ee0dce4c90bd9996",
+      "after_sha256": "557a68e35e98191b8fd03c4a39a9891beb4adb438d3122f7ee0dce4c90bd9996",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Levels/Superposition.lean": {
+      "before_sha256": "e1c373380baf2e06e67079223af8d25184f05c4c5ae6b265ac60a0a5386fb5a6",
+      "after_sha256": "e1c373380baf2e06e67079223af8d25184f05c4c5ae6b265ac60a0a5386fb5a6",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Metadata.lean": {
+      "before_sha256": "004e97c08ab11f3770825b7ea1f54086860a3358dfd65a81b63bd8053443ad74",
+      "after_sha256": "6310b1a58e257ee9008672c4c8f20209fe3b2d1556fef7f1bd8ada79daba9e55",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Support/Entanglement.lean": {
+      "before_sha256": "25ae58e33e8157daf7c4c83cc07e6b3492fa9e9b42ade970d4dd850d4ba9c60c",
+      "after_sha256": "25ae58e33e8157daf7c4c83cc07e6b3492fa9e9b42ade970d4dd850d4ba9c60c",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Support/Quantum.lean": {
+      "before_sha256": "7c8872da6db7eb18ca4c1ea20ec3ba0b809ee5bb471a3bf19fbbe52275048607",
+      "after_sha256": "0d93c1e63881ec77e07729dd652652bdb6883613b968fffc7cb6c1581bff249e",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Support/Unfold.lean": {
+      "before_sha256": "c2f21fde43a7114e656263431054b8e32f0a61f6a8ad8996e361cf179cba5ce3",
+      "after_sha256": "4dc97d62aef70d86b0e5237906e85d125e88e0877d7e172c2ad5fe98f8095381",
+      "non_comment_source_unchanged": true
+    },
+    "game/Game/Support/UnfoldAttr.lean": {
+      "before_sha256": "b01d0cfef03a5fed5c6a90893ef352bc81ba740af2a231c2af9ef2f1346925b2",
+      "after_sha256": "b01d0cfef03a5fed5c6a90893ef352bc81ba740af2a231c2af9ef2f1346925b2",
+      "non_comment_source_unchanged": true
+    }
+  }
+}

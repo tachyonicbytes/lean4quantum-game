@@ -1,0 +1,9 @@
+.lake/
+**/.i18n/*
+!game/.i18n/config.json
+/vendor/
+/dist/
+game.zip
+archive.zip
+__pycache__/
+.DS_Store
